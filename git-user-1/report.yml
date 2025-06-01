@@ -5,8 +5,8 @@ city: New York
 is_student: true
 grade:
   - subject: Math
-    grade: A
+    grade: A B
   - subject: English
-    grade: A
+    grade: A B
   - subject: Science
-    grade: A+
+    grade: A+ B
